@@ -1,0 +1,244 @@
+*{
+    padding: 0px;
+    margin:0px;
+}
+.main{
+    background-image: url(backimg1.jpg);
+    height: 750px;
+    width: 100%;
+}
+.navbar {
+  width: 100%;
+  /* background: rgba(50, 50, 50, 0.75); */
+  display: flex;
+  justify-content: space-between;
+
+ 
+}
+.logo {
+  font-size: 50px;
+  font-family: "Butcherman", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: bold;
+  color: #e20101; 
+  margin-left: 30px;
+}
+.language-select{
+    margin-left: 1100px;
+    display: flex;
+    height: 30px;
+    margin-top: 14px;
+}
+button{
+    margin-right: 40px;
+    height: 30px;
+    width: 70px;
+    margin-top: 14px;
+
+}
+h1{
+    color: white;
+    display: flex;
+    justify-content:center ;
+    margin-top: 200px;
+    /* width: 30px; */
+    font-size: 70px;
+}
+h5{
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 23px;
+}
+p{
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+input{
+    margin-left: 500px;
+    margin-top: 10px;
+    width: 360px;
+    height: 40px;
+    background-color: rgb(202, 202, 202);
+    border-color: black;
+    display: inline;
+}
+.button1{
+    width:170px;
+    height: 40px;
+    margin-top: 10px;
+    background-color: #e20101;
+  
+}
+.heading{
+    font-size: 40px;
+    color: white;
+   margin-top: 30px;
+    margin-left: 50px;
+}
+.netflix-img{
+    display: flex;
+    height: 400px;
+    width: 300px;
+    gap: 20px;
+    padding-top: 50px;
+    padding-left: 25px;
+    border-radius: 10px;
+    border: 2px solid black;
+    
+}
+.img{
+    height: 400px;
+    width: 300px;
+    display:flex ;
+    box-shadow: 2px 2px 4px 5px #676767;
+  
+}
+.netflix-img:hover{
+
+    transform: translatex(7px);
+}
+
+.reasons {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.reasons h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: linear-gradient(135deg, #1e1e2f, #2b2b3c);
+  border-radius: 12px;
+  padding: 20px;
+  width: 230px;
+  height: 250px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.card p {
+  font-size: 14px;
+  color: #ddd;
+  /* padding-top: 70px; */
+}
+.fa-desktop{
+    padding-top: 90px;
+    padding-left: 160px;
+    color: white;
+   font-size: 50px;
+}
+.fa-arrow-down{
+     padding-top: 45px;
+    padding-left: 160px;
+    color: white;
+   font-size: 50px;
+}
+.fa-face-grin-stars{
+    padding-top: 110px;
+    padding-left: 160px;
+    color: white;
+   font-size: 50px;
+}
+.fa-star{
+   padding-top: 60px;
+    padding-left: 160px;
+    color: white;
+   font-size: 50px; 
+}
+
+.question {
+   padding-top: 5%;
+    
+}
+
+
+
+.que-item {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  
+}
+
+.que-question {
+  width: 75%;
+  height: 25px;
+  padding: 15px;
+  background: #2b2b2b;
+  color: #fff;
+  border: none;
+  /* text-align: left; */
+  font-size: 21px;
+ display: flex;
+ justify-content: space-between;
+  
+}
+
+.que-question:hover {
+  background: #3a3a3a;
+}
+
+.footer{
+  color: white;
+
+}
+a{
+  color: white;
+}
+.f1{
+  list-style: none;
+  padding-right: 12%;
+}
+.f2{
+  list-style: none;
+  padding-right: 12%;
+}
+.f3{
+  list-style: none;
+  padding-right: 12%;
+}
+.f4{
+  list-style: none;
+  padding-right: 12%;
+}
+
+.footer1{
+  display: flex;
+  padding-left: 15%;
+
+}
+
+.language-select1{
+  margin-left: 200px;
+  margin-top: 20px;
+  display:flex;
+}
+.net{
+  padding-right: 37%;
+}
+
+
